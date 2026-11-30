@@ -50,10 +50,10 @@
   "devDependencies": {
     "@antfu/eslint-config": "^9.5.1",
     "@types/fs-extra": "^11.0.4",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/shell-quote": "^1.7.5",
     "bumpp": "^12.3.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3",
     "vite": "^6.4.6"

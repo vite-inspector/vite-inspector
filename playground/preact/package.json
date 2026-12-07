@@ -6,7 +6,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "preact": "^11.2.0",
+    "preact": "^11.3.0",
     "vite-inspector": "workspace:*",
     "vite-plugin-inspect": "^0.10.6"
   },

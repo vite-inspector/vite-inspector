@@ -213,8 +213,8 @@ importers:
         specifier: ^0.0.2
         version: 0.0.2(@vueuse/core@15.1.0(vue@3.5.48(typescript@5.9.3)))(rollup@4.64.12)(supports-color@7.2.0)
       unplugin-vue-components:
-        specifier: ^0.28.0
-        version: 0.28.0(@babel/parser@7.25.3)(@nuxt/kit@3.12.4(rollup@4.64.12)(supports-color@7.2.0))(rollup@4.64.12)(supports-color@7.2.0)(vue@3.5.48(typescript@5.9.3))
+        specifier: ^32.1.0
+        version: 32.1.0(@nuxt/kit@3.12.4(rollup@4.64.12)(supports-color@7.2.0))(esbuild@0.28.2)(rollup@4.64.12)(vite@6.4.6(@types/node@26.6.12)(jiti@1.21.6)(tsx@4.23.15)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3))
       unplugin-vue-prop:
         specifier: ^0.0.10
         version: 0.0.10(supports-color@7.2.0)(vue@3.5.48(typescript@5.9.3))
@@ -3905,16 +3905,17 @@ packages:
       '@vueuse/core':
         optional: true
 
-  unplugin-vue-components@0.28.0:
-    resolution: {integrity: sha512-jiTGtJ3JsRFBjgvyilfrX7yUoGKScFgbdNw+6p6kEXU+Spf/rhxzgvdfuMcvhCcLmflB/dY3pGQshYBVGOUx7Q==}
-    engines: {node: '>=14'}
+  unplugin-utils@0.3.2:
+    resolution: {integrity: sha512-xVToRh2CTmLk2HnEG7ac4rl1MJTT3RFkpS8B++/SnB0kXvuaavD+n3m/vrzyWQOdJNSZQACnbz01pnppbwV5BA==}
+    engines: {node: '>=20.19.0'}
+
+  unplugin-vue-components@32.1.0:
+    resolution: {integrity: sha512-YiUkSxuRjab18XFOrX5VsIxXzccrfmHVGsGeJgSgklb829DQmCy9E4vvDUE4tuvZZdxyFJZX0Oc4TPnnxiiMyg==}
+    engines: {node: '>=20.19.0'}
     peerDependencies:
-      '@babel/parser': ^7.15.8
-      '@nuxt/kit': ^3.2.2
-      vue: 2 || 3
+      '@nuxt/kit': ^3.2.2 || ^4.0.0
+      vue: ^3.0.0
     peerDependenciesMeta:
-      '@babel/parser':
-        optional: true
       '@nuxt/kit':
         optional: true
 
@@ -3930,9 +3931,41 @@ packages:
     resolution: {integrity: sha512-bEqQxeC7rxtxPZ3M5V4Djcc4lQqKPgGe3mAWZvxcSmX5jhGxll19NliaRzQSQPrk4xJZSGniK3puLWpRuZN7VQ==}
     engines: {node: '>=14.0.0'}
 
-  unplugin@2.3.11:
-    resolution: {integrity: sha512-5uKD0nqiYVzlmCRs01Fhs2BdkEgBS3SAVP6ndrBsuK42iC2+JHyxM05Rm9G8+5mkmRtzMZGY8Ct5+mliZxU/Ww==}
-    engines: {node: '>=18.12.0'}
+  unplugin@3.8.0:
+    resolution: {integrity: sha512-41GuRch/ihay31XndI1aSC1hvZm8a2JcqlWrC+YJjwIDSbnjALsSlii0uKJ9p0SIUjrlz1yZkZMaZ3dyiId3tg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@farmfe/core': '*'
+      '@rsbuild/core': '*'
+      '@rspack/core': '*'
+      bun-types-no-globals: '*'
+      esbuild: '*'
+      rolldown: '*'
+      rollup: '*'
+      unloader: '*'
+      vite: '*'
+      webpack: '*'
+    peerDependenciesMeta:
+      '@farmfe/core':
+        optional: true
+      '@rsbuild/core':
+        optional: true
+      '@rspack/core':
+        optional: true
+      bun-types-no-globals:
+        optional: true
+      esbuild:
+        optional: true
+      rolldown:
+        optional: true
+      rollup:
+        optional: true
+      unloader:
+        optional: true
+      vite:
+        optional: true
+      webpack:
+        optional: true
 
   untyped@1.4.2:
     resolution: {integrity: sha512-nC5q0DnPEPVURPhfPQLahhSTnemVtPzdx7ofiRxXpOB2SYnb3MfdU3DVGyJdS8Lx+tBWeAePO8BfU/3EgksM7Q==}
@@ -8167,25 +8200,36 @@ snapshots:
       - rollup
       - supports-color
 
-  unplugin-vue-components@0.28.0(@babel/parser@7.25.3)(@nuxt/kit@3.12.4(rollup@4.64.12)(supports-color@7.2.0))(rollup@4.64.12)(supports-color@7.2.0)(vue@3.5.48(typescript@5.9.3)):
+  unplugin-utils@0.3.2:
     dependencies:
-      '@antfu/utils': 0.7.10
-      '@rollup/pluginutils': 5.4.0(rollup@4.64.12)
-      chokidar: 3.6.0
-      debug: 4.4.3(supports-color@7.2.0)
-      fast-glob: 3.3.2
-      local-pkg: 0.5.1
+      pathe: 2.0.3
+      picomatch: 4.0.7
+
+  unplugin-vue-components@32.1.0(@nuxt/kit@3.12.4(rollup@4.64.12)(supports-color@7.2.0))(esbuild@0.28.2)(rollup@4.64.12)(vite@6.4.6(@types/node@26.6.12)(jiti@1.21.6)(tsx@4.23.15)(yaml@2.9.1))(vue@3.5.48(typescript@5.9.3)):
+    dependencies:
+      chokidar: 5.0.0
+      local-pkg: 1.2.1
       magic-string: 0.30.21
-      minimatch: 9.0.5
       mlly: 1.8.2
-      unplugin: 2.3.11
+      obug: 2.2.1
+      picomatch: 4.0.7
+      tinyglobby: 0.2.17
+      unplugin: 3.8.0(esbuild@0.28.2)(rollup@4.64.12)(vite@6.4.6(@types/node@26.6.12)(jiti@1.21.6)(tsx@4.23.15)(yaml@2.9.1))
+      unplugin-utils: 0.3.2
       vue: 3.5.48(typescript@5.9.3)
     optionalDependencies:
-      '@babel/parser': 7.25.3
       '@nuxt/kit': 3.12.4(rollup@4.64.12)(supports-color@7.2.0)
     transitivePeerDependencies:
+      - '@farmfe/core'
+      - '@rsbuild/core'
+      - '@rspack/core'
+      - bun-types-no-globals
+      - esbuild
+      - rolldown
       - rollup
-      - supports-color
+      - unloader
+      - vite
+      - webpack
 
   unplugin-vue-prop@0.0.10(supports-color@7.2.0)(vue@3.5.48(typescript@5.9.3)):
     dependencies:
@@ -8214,12 +8258,16 @@ snapshots:
       webpack-sources: 3.2.3
       webpack-virtual-modules: 0.6.2
 
-  unplugin@2.3.11:
+  unplugin@3.8.0(esbuild@0.28.2)(rollup@4.64.12)(vite@6.4.6(@types/node@26.6.12)(jiti@1.21.6)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
-      acorn: 8.19.0
+      '@rolldown/pluginutils': 1.1.2
       picomatch: 4.0.7
       webpack-virtual-modules: 0.6.2
+    optionalDependencies:
+      esbuild: 0.28.2
+      rollup: 4.64.12
+      vite: 6.4.6(@types/node@26.6.12)(jiti@1.21.6)(tsx@4.23.15)(yaml@2.9.1)
 
   untyped@1.4.2(supports-color@7.2.0):
     dependencies:
